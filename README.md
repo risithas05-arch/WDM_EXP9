@@ -1,5 +1,7 @@
 ### EX9 Preprocessing on Twitter Data using Rapidminer
-### DATE: 
+### DATE: 07/12/20206
+### NAME; RISITHA S
+### REG NO: 212225240119
 ### AIM: To implement preprocessing technique on Twitter Data using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -26,5 +28,14 @@ for this purpose.
 
 
 ### Output:
+<img width="1045" height="865" alt="image" src="https://github.com/user-attachments/assets/80168b32-d0c8-4d2f-8e18-858f9d1696e1" />
+
+<img width="1030" height="766" alt="image" src="https://github.com/user-attachments/assets/68c506b4-b675-4891-a797-b3a7b15fe57d" />
+
+<img width="1403" height="865" alt="image" src="https://github.com/user-attachments/assets/29aa8017-92d6-4e55-8b88-23ceaf08323f" />
+
+
+
 
 ### Result:
+Thus, the preprocessing technique on Twitter Data using Rapidminer was implemented successfully.
